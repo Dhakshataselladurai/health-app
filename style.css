@@ -1,0 +1,45 @@
+body {
+    font-family: Arial;
+    background: #f9f9f9;
+}
+
+.container {
+    width: 350px;
+    margin: 70px auto;
+    padding: 25px;
+    border-radius: 10px;
+    background: white;
+    box-shadow: 0 0 10px #ccc;
+}
+
+input {
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0;
+    border-radius: 5px;
+    border: 1px solid #aaa;
+}
+
+button {
+    width: 100%;
+    padding: 10px;
+    background: #ff5733;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+.link {
+    color: blue;
+    cursor: pointer;
+}
+/* this is for second page user info*/
+select {
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0;
+    border-radius: 5px;
+    border: 1px solid #aaa;
+    background: white;
+}
